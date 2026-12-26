@@ -1,6 +1,6 @@
 # Sapal Yonghang
 
-> Events and hospitality professional with an MSc in International Event Management (Pass with Commendation). Three years of experience across the UAE and UK, from the Dubai World Cup for 3,000+ attendees to multi-day conferences in Belfast.
+> MSc International Event Management. Seeking PhD opportunities on AI, work and service experience, and open to hospitality and events roles. Events and hospitality professional with three years of experience across the UAE and UK.
 
 Based in Kathmandu, Nepal. This is the personal portfolio website of Sapal Yonghang, an event management professional.
 
@@ -8,6 +8,9 @@ Based in Kathmandu, Nepal. This is the personal portfolio website of Sapal Yongh
 - Role: Events and Hospitality Professional
 - Focus: MICE and spectator events, live event support, guest registration, venue setup, supplier liaison and guest service
 - Languages: English (fluent), Hindi (fluent)
+
+## Research Interest
+After Adoption: AI, Work and Service Experience in Hospitality, Events and Tourism. What happens once AI is in daily use: how it changes the work of staff, how it fits with existing systems and how guests respond, studied comparatively across higher-income and developing economies.
 
 ## Experience
 - Meydan Hotels & Hospitality, Dubai (May 2018 – Feb 2021): Waiter, Conference & Events. Large-scale corporate and spectator events including the Dubai World Cup (3,000+ attendees), Sensation Dubai and Red Bull Car Drift Dubai.
@@ -17,7 +20,7 @@ Based in Kathmandu, Nepal. This is the personal portfolio website of Sapal Yongh
 - Lansia Ltd, London (Jun 2023 – Oct 2025): Crew Member.
 
 ## Education
-- MSc International Event Management, Ulster University, Belfast (2022 – 2023): Pass with Commendation.
+- MSc International Event Management, Ulster University, Belfast (2022 – 2023): Pass with Commendation. Dissertation: Global Sports Event: Understanding Future Possibility in the Context of Nepal.
 - Higher Diploma in Hotel Management, Fachhochschule Salzburg University of Applied Sciences, delivered in Kathmandu, Nepal (2013 – 2017): With merit.
 - Google Foundations of Project Management, Coursera (Oct 2025).
 
@@ -29,4 +32,4 @@ Four short observation pieces on events: Beyond the Crowd, Behind the Event, Eve
 - Email: splyh4@gmail.com
 - LinkedIn: https://www.linkedin.com/in/yhspl/
 - Instagram: https://www.instagram.com/sapal.yh/
-- CV: https://sapalyh.github.io/portfolio/Sapal_Yonghang.pdf
+- CV: available on request through the website
